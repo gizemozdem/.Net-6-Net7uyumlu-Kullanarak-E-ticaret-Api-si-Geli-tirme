@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "c+mPEEqOmHZeNK+XTZOQqQ6j8BN2F6xdO4afNaiaET4=",
+  "Source": "ECommerce_API",
+  "BasePath": "_content/ECommerce_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
